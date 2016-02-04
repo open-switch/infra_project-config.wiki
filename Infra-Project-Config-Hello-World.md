@@ -1,1 +1,0 @@
-Infra Project Config Hello World
